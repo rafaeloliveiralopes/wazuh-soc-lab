@@ -1,0 +1,2 @@
+<!-- Inserir dentro da seção syscheck existente do coletor Linux. -->
+<directories realtime="yes" check_all="yes">/opt/soc-lab/fim</directories>

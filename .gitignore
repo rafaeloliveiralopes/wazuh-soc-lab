@@ -1,0 +1,11 @@
+.env*
+*.pem
+*.key
+*.log
+*.p12
+*.tar*
+*.zip
+__pycache__/
+private/
+evidence/
+alerts*.json*
